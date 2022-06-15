@@ -1,4 +1,4 @@
-# Introducting GARFIELD, A Recommender System for Personalizing Gamified Learning.
+# Introducting GARFIELD
 ![](https://github.com/rodriguesluiz/GARFIELD/blob/main/garfielddemogif.gif)
 
 GARFIELD, the Gamification Automatic Recommender for Interactive Education and Learning Domains, is a recommender system for personalizing gamification built upon data from real experiences. Its goal is to indicate the most suitable gamification design according to students' characteristics and the expected intrinsic motivation level. 
@@ -15,7 +15,7 @@ At this moment, GARFIELD is an interactive, web-based system built using the R s
 
 - Requirements: 
 1. You must have R installed in your machine. 
-2. The following R packages are necessary too: shiny, ggplot2, nnet. But, those will be installed (if don't have them yet) once you completed the steps described next.
+2. The following R packages are necessary too: shiny, ggplot2, nnet. But, those will be installed (if don't have them yet) once you complete the steps described next.
 
 - Step-by-step to run GARFIELD
 1. Clone this project
