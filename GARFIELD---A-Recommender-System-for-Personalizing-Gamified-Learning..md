@@ -1,4 +1,5 @@
 ![](https://github.com/rodriguesluiz/GARFIELD/blob/main/garfielddemogif.gif)
+
 GARFIELD, the Gamification Automatic Recommender for Interactive Education and Learning Domains, is a recommender system for personalizing gamification built upon data from real experiences. Its goal is to indicate the most suitable gamification design according to students' characteristics and the expected intrinsic motivation level. 
 
 The reason we need GARFIELD is that, while gamification has the potential to maximize motivation, which is central for learning, it does not always work, possibly due to design limitations. Researchers have developed strategies to improve gamification designs through personalization, but most of those are based on theoretical understanding of game elements and their impact on students, instead of considering real interaction data. Thereby, they are limited because _potential_ experiences might not reflect _real_ experiences. To address this gap, we developed GARFIELD.
